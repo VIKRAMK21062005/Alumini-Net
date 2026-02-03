@@ -1,0 +1,65 @@
+================================================================================
+GBHM ALGORITHM - EVALUATION REPORT
+Graph-Based Hierarchical Matching System
+================================================================================
+
+SYSTEM INFORMATION
+--------------------------------------------------------------------------------
+Total Students: 3
+Total Alumni: 5
+Total Recommendations Generated: 15
+
+MATCH SCORE STATISTICS
+--------------------------------------------------------------------------------
+Overall Mean Score: 299.33 points
+Overall Median Score: 300.00 points
+Overall Std Dev: 172.56 points
+Min Score: 50.00 points
+Max Score: 650.00 points
+
+Top-3 Mean Score: 388.89 points
+Top-3 Median Score: 400.00 points
+Top-3 Std Dev: 156.56 points
+
+HIERARCHICAL COMPONENT CONTRIBUTIONS (Top-3 Avg)
+--------------------------------------------------------------------------------
+University (L0)              66.67 pts  (contributes in 33.3% of matches)
+Industry (L0)                88.89 pts  (contributes in 55.6% of matches)
+Degree (L0)                  66.67 pts  (contributes in 66.7% of matches)
+Skills (L1)                 120.00 pts  (contributes in 88.9% of matches)
+Interests (L1)                7.78 pts  (contributes in 11.1% of matches)
+Mentoring (L2)                5.56 pts  (contributes in 11.1% of matches)
+Company (Add)                 0.00 pts  (contributes in 0.0% of matches)
+Availability (Add)           33.33 pts  (contributes in 66.7% of matches)
+
+STUDENT COVERAGE ANALYSIS
+--------------------------------------------------------------------------------
+Students with score >= 100: 3/3 (100.0%)
+Students with score >= 200: 3/3 (100.0%)
+Students with score >= 300: 3/3 (100.0%)
+Students with score >= 400: 3/3 (100.0%)
+Students with score >= 500: 3/3 (100.0%)
+
+ALUMNI RECOMMENDATION FREQUENCY (Top-3)
+--------------------------------------------------------------------------------
+John Smith                     3 times
+Michael Chen                   3 times
+Sarah Johnson                  2 times
+Emily Rodriguez                1 times
+
+BEST MATCH SCORES BY STUDENT
+--------------------------------------------------------------------------------
+Alice Brown                  650 pts  -> John Smith
+Bob Martinez                 510 pts  -> Sarah Johnson
+Carol Zhang                  500 pts  -> Sarah Johnson
+
+MATCHING EFFECTIVENESS
+--------------------------------------------------------------------------------
+Average score for Top-1: 553.33 points
+Average score for Top-2: 443.33 points
+Average score for Top-3: 388.89 points
+Average score for Top-5: 299.33 points
+
+================================================================================
+END OF REPORT
+================================================================================
